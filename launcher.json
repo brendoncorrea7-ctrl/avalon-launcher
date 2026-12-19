@@ -1,0 +1,51 @@
+{
+  "_leia": "Único arquivo que você precisa editar / The only file you need to edit. Guia: docs/GUIA.pt-BR.md · Guide: docs/GUIDE.en.md. Depois / After: npm run build.",
+  "nome": "Avalon HLRP",
+  "_idioma": "Troque para \"en\" e todo o launcher fica em inglês (e vice-versa). Textos abaixo: um texto só ou { \"pt-BR\": …, \"en\": … }; null = texto padrão já traduzido. / Set to \"en\" for English. Texts below: one string or { \"pt-BR\": …, \"en\": … }; null = built-in default, already translated.",
+  "idioma": "pt-BR",
+  "identificador": "com.avalonhlrp.launcher",
+  "editora": "Avalon HLRP",
+  "descricao": {
+    "pt-BR": "Launcher do servidor Avalon | HLRP. Requer o launcher oficial do ArcaneMP.",
+    "en": "Avalon | HLRP server launcher. Requires the official ArcaneMP launcher."
+  },
+  "servidor": {
+    "api": "http://104.234.224.28:27017",
+    "endereco": "104.234.224.28:27015"
+  },
+  "links": {
+    "discord": "https://discord.gg/Wsdw5SCBS2",
+    "site": "",
+    "ajudaArcanemp": "https://discord.gg/Wsdw5SCBS2"
+  },
+  "textos": {
+    "fase": {
+      "selo": "Beta",
+      "texto": { "pt-BR": "Servidor em testes.", "en": "Server in testing." }
+    },
+    "lugar": null,
+    "aviso": null,
+    "copyright": null
+  },
+  "cores": {
+    "fundo": "#0F1420",
+    "painel": "#18202F",
+    "destaque": "#6FB3E8",
+    "texto": "#EEF3FA"
+  },
+  "recursos": {
+    "feiticosPorVoz": true,
+    "selecaoFalada": true,
+    "berrador": true,
+    "teclaDeFalar": true,
+    "ajusteRostosDeMod": true,
+    "whitelist": false
+  },
+  "atualizacao": {
+    "ativa": true,
+    "manifesto": "https://github.com/brendoncorrea7-ctrl/avalon-launcher/releases/latest/download/latest.json",
+    "chavePublica": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDBBNzFFM0MyMjVERjgxNzYKUldSMmdkOGx3dU54Q2hRVjV0MUttQ01kNUtuVkdEQldZN01XNnlBcnNpMzVTa3V6VDUvclAyOHIK",
+    "repositorio": "brendoncorrea7-ctrl/avalon-launcher"
+
+  }
+}
